@@ -1,6 +1,7 @@
 ---
 title: 国文 R7s 移植 KOReader 正式开源了，简单聊两句
 pubDatetime: 2026-12-14T08:45:15Z
+modDatetime: 2026-12-14T12:20:00Z
 description: 停更多年的国文 R7s 系统绑死了当当，我从 WiFi 传书找到漏洞拿到 root，花小一个月适配好 KOReader 并开源了，刷机脚本、风险提示和装机地址都在这里
 draft: false
 tags:
@@ -13,6 +14,8 @@ tags:
 categories:
   - 技术笔记
 ---
+
+![国文 R7s 移植 KOReader 正式开源](/images/cover-r7s-koreader.jpg)
 
 ## 背景
 
@@ -38,8 +41,7 @@ categories:
 
 本来以为把自己那套脚本整理一下就行，但是要做到别人机器开箱即用，工作量还是要大挺多，自己用只要成功一次，别人用要保证失败也能救回来。业余时间断断续续又搞了小一个月，有些事情必须在这里说明下。
 
-✅ 本仓库教程**会**：利用原厂上传漏洞拿到 root，装入 KOReader 和微读插件，修改原系统的开机引导脚本。
-❌ 本仓库教程**不会动**的部分：uboot、内核、分区表、原厂镜像分区等，尽可能保证原系统安全。
+✅ 本仓库教程**会**：利用原厂上传漏洞拿到 root，装入 KOReader 和微读插件，修改原系统的开机引导脚本。<br>❌ 本仓库教程**不会动**的部分：uboot、内核、分区表、原厂镜像分区等，尽可能保证原系统安全。
 
 ⚠️ **风险须知**
 
@@ -50,6 +52,7 @@ categories:
 🙏 适合人群：知道装机脚本会改动系统里的哪些部分、会用 AI 工具辅助安装和排错的人。继续往下读，就默认你已知晓以上风险。
 
 ❗ **免责声明**
+
 本教程仅用于开发学习，漏洞发掘仅用于开发测试，属个人兴趣研究，不对任何设备的安全性做承诺。本仓库涉及的任何脚本不得用于商业牟利。
 
 ⭐️ **其他必须说明的事情**
@@ -64,7 +67,6 @@ categories:
 
 目前我**个人认为**微读插件现在属于比较安全的方式，我修复了阅读时长统计上报的 bug（之前会一直上报），但是肯定还有封号可能，请“猥琐”使用，辅助阅读为主，有些功能还是 app 上使用比较好，别尝试下载未购买书籍等等。
 
-装机向导页面：[wuruofan.github.io/koreader-r7s-port](https://wuruofan.github.io/koreader-r7s-port/)
-开源仓库地址：[github.com/wuruofan/koreader-r7s-port](https://github.com/wuruofan/koreader-r7s-port)
+装机向导页面：[wuruofan.github.io/koreader-r7s-port](https://wuruofan.github.io/koreader-r7s-port/)<br>开源仓库地址：[github.com/wuruofan/koreader-r7s-port](https://github.com/wuruofan/koreader-r7s-port)
 
 最后，祝阅读开心！欢迎 Star。
