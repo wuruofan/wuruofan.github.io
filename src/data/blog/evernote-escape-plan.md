@@ -3,7 +3,7 @@ title: 印象笔记逃跑计划-上
 pubDatetime: 2026-12-25T07:03:58Z
 cover: /images/cover-evernote-escape.jpg
 description: 印象笔记中国版现在把多个笔记导出 html 格式的方式去掉了，只有是那个恶心的加密 notes 格式，用户完全没法批量导出自己的个人笔记到其他平台，完全不当人。于是，我就自己做了个印象笔记导出工具：yinxiang-notes-export。
-draft: true
+draft: false
 ---
 
 ![封面图](/images/cover-evernote-escape.jpg)
