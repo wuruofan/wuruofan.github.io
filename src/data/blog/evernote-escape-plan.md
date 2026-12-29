@@ -1,9 +1,15 @@
 ---
-title: 印象笔记逃跑计划-上
+title: 印象笔记逃跑计划 - 上
 pubDatetime: 2026-12-25T07:03:58Z
 cover: /images/cover-evernote-escape.jpg
 description: 印象笔记中国版现在把多个笔记导出 html 格式的方式去掉了，只有是那个恶心的加密 notes 格式，用户完全没法批量导出自己的个人笔记到其他平台，完全不当人。于是，我就自己做了个印象笔记导出工具：yinxiang-notes-export。
 draft: false
+tags:
+  - 印象笔记
+  - yinxiang-notes-export
+  - 软件工具
+  - Markdown
+  - 开源
 ---
 
 ![封面图](/images/cover-evernote-escape.jpg)
@@ -26,7 +32,7 @@ draft: false
 
 再比如，当笔记较长时，卡顿非常明显。再再比如，那个图片插入之后大小调整之后，切个笔记可能大小又变回去了。
 
-反正就是感觉鸡肋，新的笔记软件也没选好，Obsidian、AppFlowy、Joplin、Logseq 等等都试了，还没找到特别满意的，所以，这篇就叫做《逃跑计划-上》
+反正就是感觉鸡肋，新的笔记软件也没选好，Obsidian、AppFlowy、Joplin、Logseq 等等都试了，还没找到特别满意的，所以，这篇就叫做《逃跑计划-上》吧。
 
 ## 印象笔记导出工具
 
@@ -36,11 +42,11 @@ draft: false
 
 ![导出界面](/images/yinxiang-notes-export.png)
 
-界面差不多就上面这样，左边勾要导的笔记本，右边勾里面的笔记，也能跨笔记本挑，找笔记直接搜就行。选中之后点「导出选中」，中途断了还能接着导，想全要的话直接点「导出全部笔记本」。
+界面差不多就上面这样，左边勾要导的笔记本，右边勾里面的笔记，也能跨笔记本勾选，支持搜索。选中之后点「导出选中」，支持“断点续导”，想全要的话直接点「导出全部笔记本」。
 
 ![导出记录](/images/yinxiang-export-records.png)
 
-导出一次，Markdown 和 ENEX 两个包都会生成，Markdown 会自动下载，ENEX 可以到「导出记录」里再下。链接格式可以选，ENEX 是印象笔记/Evernote 的通用导出格式，很多其他笔记软件都能直接导入。「导出记录」里也能随时找到之前导出的东西重新下载。
+导出一次，Markdown 和 ENEX 两个包都会生成，Markdown 会自动下载，ENEX 可以到「导出记录」里下载。导出 Markdown 时链接格式可以选，而 ENEX 是印象笔记/Evernote 的通用导出格式，很多其他笔记软件都能直接导入。
 
 ## 安装方法
 
